@@ -65,7 +65,7 @@
 		<dc:language>en-US</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/2145</dc:source>
 		<dc:source>https://archive.org/details/benhurtaleofchri1922wall</dc:source>
-		<meta property="schema:wordCount">199114</meta>
+		<meta property="schema:wordCount">199111</meta>
 		<meta property="schema:educationalLevel">69.92</meta>
 		<link href="https://en.wikipedia.org/wiki/Ben-Hur:_A_Tale_of_the_Christ" rel="schema:sameAs"/>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
